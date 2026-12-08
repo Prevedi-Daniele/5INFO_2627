@@ -1,6 +1,5 @@
 <svelte:head>
 	<title>Carello Svelte</title>
-	<link rel="stylesheet" href="https://fonts.googleapis.com/icon?family=Material+Icons">
 </svelte:head>
 
 <h1 class="main-title">Carello Svelte</h1>

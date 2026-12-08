@@ -1,8 +1,8 @@
 <script>
-    import { arrayCarrello } from '../lib/store.js'
+    import { arrayCarrello } from '../store.js'
 
     let totale
-    $: totale = $arrayCarrello.reduce((acc, item) => acc + (item.prezzo * item.quantita), 0)
+    $: totale = $arrayCarrello.reduce((acc, item) => acc + (item.costo * item.quantita), 0)
 </script>
 
 <table>

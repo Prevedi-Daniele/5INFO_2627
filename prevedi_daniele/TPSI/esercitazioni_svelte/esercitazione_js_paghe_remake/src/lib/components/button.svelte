@@ -13,7 +13,7 @@
     }
 </script>
 
-<span class="material-icons icon">{nomeIcona}</span>
+<span class="material-icons icon" on:click={clickIntercept}>{nomeIcona}</span>
 
 <style>
     .icon {
